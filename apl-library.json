@@ -1,20 +1,20 @@
 {
-  "name": "nn3d",
-  "package": "nn3d",
-  "version": "1.0.0",
-  "title": "مكتبة nn3d — مكتبة nn3d للغة APL للغة APL",
-  "description": "مكتبة nn3d للغة APL. كلمات عربية للغة APL تلف حزمة nn3d.",
-  "entry": "nn3d_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nn3d"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nn3d"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nn3d"
+ "name": "nn3d",
+ "package": "nn3d",
+ "version": "1.0.0",
+ "title": "مكتبة nn3d للغة APL",
+ "description": "مكتبة nn3d للغة APL. كلمات عربية للغة APL تلف حزمة nn3d.",
+ "entry": "nn3d_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nn3d"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nn3d"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nn3d"
 }
