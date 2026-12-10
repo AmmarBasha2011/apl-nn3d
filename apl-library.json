@@ -3,7 +3,7 @@
  "package": "nn3d",
  "version": "1.0.0",
  "title": "مكتبة nn3d للغة APL",
- "description": "مكتبة nn3d للغة APL. كلمات عربية للغة APL تلف حزمة nn3d.",
+ "description": "مشاهدة تدريب الشبكات العصبية ثلاثي الأبعاد في المتصفح بأسماء عربية: المخطط والخادم.",
  "entry": "nn3d_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
